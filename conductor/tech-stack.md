@@ -18,6 +18,6 @@
 - **API Documentation:** **Swagger UI** (built-in with FastAPI) for interactive API testing.
 
 ## 5. Development & Tooling
-- **Package Manager:** **pip** (Standard) or **Poetry** (Advanced dependency management).
+- **Package Manager:** **Poetry** - For dependency management and virtual environments.
 - **Style Guide:** **PEP 8** for Python code consistency.
 - **Testing:** **pytest** for unit and integration testing.
