@@ -14,8 +14,8 @@
 - [x] Task: Verify the environment and test suite afb3c84
     - [x] Run `poetry install` to ensure all dependencies are locked
     - [x] Run all tests using `poetry run pytest` and verify they pass
-- [ ] Task: Legacy file removal
-    - [ ] Remove `requirements.txt`
+- [x] Task: Legacy file removal d2ff8dd
+    - [x] Remove `requirements.txt`
 - [ ] Task: Update project documentation
     - [ ] Update `conductor/workflow.md` or other guides to include Poetry commands
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Verification & Cleanup' (Protocol in workflow.md)
