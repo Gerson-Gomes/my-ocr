@@ -4,8 +4,8 @@
 - [x] Task: Initialize Poetry and create `pyproject.toml` 8c86bf1
     - [x] Run `poetry init --no-interaction`
     - [x] Verify `pyproject.toml` creation
-- [ ] Task: Migrate production dependencies to Poetry
-    - [ ] Add `fastapi`, `uvicorn`, `pytesseract`, `pymupdf`, `pillow`, `python-multipart` via `poetry add`
+- [x] Task: Migrate production dependencies to Poetry 0a3c177
+    - [x] Add `fastapi`, `uvicorn`, `pytesseract`, `pymupdf`, `pillow`, `python-multipart` via `poetry add`
 - [ ] Task: Migrate development dependencies to Poetry
     - [ ] Add `pytest`, `pytest-cov`, `httpx` via `poetry add --group dev`
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Initialization & Dependency Migration' (Protocol in workflow.md)
