@@ -11,9 +11,9 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup & OCR Integration' (Protocol in workflow.md) 4433c07
 
 ## Phase 2: PDF & Batch Processing
-- [ ] Task: Implement PDF page-to-image extraction using PyMuPDF
-    - [ ] Write tests for PDF image extraction
-    - [ ] Implement `pdf_processor.py` with `extract_pages_as_images` function
+- [x] Task: Implement PDF page-to-image extraction using PyMuPDF 43a0853
+    - [x] Write tests for PDF image extraction
+    - [x] Implement `pdf_processor.py` with `extract_pages_as_images` function
 - [ ] Task: Implement batch processing logic with progress tracking
     - [ ] Write tests for batch processing and progress reporting
     - [ ] Implement `batch_processor.py` to coordinate PDF/image processing and OCR
