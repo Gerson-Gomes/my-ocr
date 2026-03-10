@@ -17,9 +17,9 @@
 - [x] Task: Implement batch processing logic with progress tracking 7353395
     - [x] Write tests for batch processing and progress reporting
     - [x] Implement `batch_processor.py` to coordinate PDF/image processing and OCR
-- [ ] Task: Implement Markdown output formatter
-    - [ ] Write tests for Markdown formatting
-    - [ ] Implement `markdown_formatter.py`
+- [x] Task: Implement Markdown output formatter 5fe9187
+    - [x] Write tests for Markdown formatting
+    - [x] Implement `markdown_formatter.py`
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: PDF & Batch Processing' (Protocol in workflow.md)
 
 ## Phase 3: API Integration & Finalization
