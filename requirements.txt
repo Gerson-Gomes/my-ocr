@@ -6,3 +6,4 @@ pillow
 pytest
 pytest-cov
 python-multipart
+httpx
