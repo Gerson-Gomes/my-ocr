@@ -23,9 +23,9 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: PDF & Batch Processing' (Protocol in workflow.md) 5df1825
 
 ## Phase 3: API Integration & Finalization
-- [ ] Task: Create FastAPI endpoints for uploading PDFs/images and starting OCR jobs
-    - [ ] Write integration tests for API endpoints
-    - [ ] Implement `main.py` with upload and status endpoints
+- [x] Task: Create FastAPI endpoints for uploading PDFs/images and starting OCR jobs d9aecb0
+    - [x] Write integration tests for API endpoints
+    - [x] Implement `main.py` with upload and status endpoints
 - [ ] Task: Finalize real-time progress tracking via API
     - [ ] Write tests for real-time status updates
     - [ ] Implement async processing and status polling
