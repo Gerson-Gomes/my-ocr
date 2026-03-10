@@ -1,7 +1,7 @@
 # Implementation Plan - Core OCR engine and PDF/image processing pipeline
 
 ## Phase 1: Environment Setup & OCR Integration
-- [ ] Task: Set up Python development environment and install dependencies (FastAPI, pytesseract, PyMuPDF, Pillow)
+- [x] Task: Set up Python development environment and install dependencies (FastAPI, pytesseract, PyMuPDF, Pillow) ea69433
 - [ ] Task: Implement basic Tesseract OCR wrapper for single image text extraction
     - [ ] Write tests for basic text extraction
     - [ ] Implement `ocr_engine.py` with `extract_text` function
