@@ -54,6 +54,8 @@ def test_full_ocr_flow():
         max_retries -= 1
         
     assert status_resp.json()["status"] == "completed"
+    assert status_resp.json()["progress"] == status_resp.json()["total"]
+    assert status_resp.json()["total"] > 0
     # Check for some parts of the text, allowing for minor OCR errors
     result_text = "".join(status_resp.json()["result"].split())
     assert "Page1" in result_text
