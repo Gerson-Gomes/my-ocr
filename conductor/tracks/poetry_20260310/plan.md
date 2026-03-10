@@ -16,6 +16,6 @@
     - [x] Run all tests using `poetry run pytest` and verify they pass
 - [x] Task: Legacy file removal d2ff8dd
     - [x] Remove `requirements.txt`
-- [ ] Task: Update project documentation
-    - [ ] Update `conductor/workflow.md` or other guides to include Poetry commands
+- [x] Task: Update project documentation e4c8eeb
+    - [x] Update `conductor/workflow.md` or other guides to include Poetry commands
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Verification & Cleanup' (Protocol in workflow.md)
