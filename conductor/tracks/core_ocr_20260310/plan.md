@@ -1,0 +1,32 @@
+# Implementation Plan - Core OCR engine and PDF/image processing pipeline
+
+## Phase 1: Environment Setup & OCR Integration
+- [ ] Task: Set up Python development environment and install dependencies (FastAPI, pytesseract, PyMuPDF, Pillow)
+- [ ] Task: Implement basic Tesseract OCR wrapper for single image text extraction
+    - [ ] Write tests for basic text extraction
+    - [ ] Implement `ocr_engine.py` with `extract_text` function
+- [ ] Task: Implement image pre-processing pipeline (grayscale, thresholding)
+    - [ ] Write tests for image pre-processing
+    - [ ] Implement `image_processor.py` with `preprocess_image` function
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup & OCR Integration' (Protocol in workflow.md)
+
+## Phase 2: PDF & Batch Processing
+- [ ] Task: Implement PDF page-to-image extraction using PyMuPDF
+    - [ ] Write tests for PDF image extraction
+    - [ ] Implement `pdf_processor.py` with `extract_pages_as_images` function
+- [ ] Task: Implement batch processing logic with progress tracking
+    - [ ] Write tests for batch processing and progress reporting
+    - [ ] Implement `batch_processor.py` to coordinate PDF/image processing and OCR
+- [ ] Task: Implement Markdown output formatter
+    - [ ] Write tests for Markdown formatting
+    - [ ] Implement `markdown_formatter.py`
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: PDF & Batch Processing' (Protocol in workflow.md)
+
+## Phase 3: API Integration & Finalization
+- [ ] Task: Create FastAPI endpoints for uploading PDFs/images and starting OCR jobs
+    - [ ] Write integration tests for API endpoints
+    - [ ] Implement `main.py` with upload and status endpoints
+- [ ] Task: Finalize real-time progress tracking via API
+    - [ ] Write tests for real-time status updates
+    - [ ] Implement async processing and status polling
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: API Integration & Finalization' (Protocol in workflow.md)
