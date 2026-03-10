@@ -10,7 +10,7 @@
     - [x] Implement `image_processor.py` with `preprocess_image` function
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup & OCR Integration' (Protocol in workflow.md) 4433c07
 
-## Phase 2: PDF & Batch Processing
+## Phase 2: PDF & Batch Processing [checkpoint: 5df1825]
 - [x] Task: Implement PDF page-to-image extraction using PyMuPDF 43a0853
     - [x] Write tests for PDF image extraction
     - [x] Implement `pdf_processor.py` with `extract_pages_as_images` function
@@ -20,7 +20,7 @@
 - [x] Task: Implement Markdown output formatter 5fe9187
     - [x] Write tests for Markdown formatting
     - [x] Implement `markdown_formatter.py`
-- [ ] Task: Conductor - User Manual Verification 'Phase 2: PDF & Batch Processing' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: PDF & Batch Processing' (Protocol in workflow.md) 5df1825
 
 ## Phase 3: API Integration & Finalization
 - [ ] Task: Create FastAPI endpoints for uploading PDFs/images and starting OCR jobs
