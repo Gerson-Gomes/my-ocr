@@ -150,27 +150,31 @@ Before marking any task complete, verify:
 
 ## Development Commands
 
-**AI AGENT INSTRUCTION: This section should be adapted to the project's specific language, framework, and build tools.**
-
 ### Setup
 ```bash
-# Example: Commands to set up the development environment (e.g., install dependencies, configure database)
-# e.g., for a Node.js project: npm install
-# e.g., for a Go project: go mod tidy
+# Install Poetry if not already installed
+# curl -sSL https://install.python-poetry.org | python3 -
+
+# Install dependencies and create virtual environment
+poetry install
 ```
 
 ### Daily Development
 ```bash
-# Example: Commands for common daily tasks (e.g., start dev server, run tests, lint, format)
-# e.g., for a Node.js project: npm run dev, npm test, npm run lint
-# e.g., for a Go project: go run main.go, go test ./..., go fmt ./...
+# Run tests
+export PYTHONPATH=. && poetry run pytest
+
+# Run tests with coverage
+export PYTHONPATH=. && poetry run pytest --cov=app
+
+# Start the FastAPI server
+export PYTHONPATH=. && poetry run uvicorn app.main:app --reload
 ```
 
 ### Before Committing
 ```bash
-# Example: Commands to run all pre-commit checks (e.g., format, lint, type check, run tests)
-# e.g., for a Node.js project: npm run check
-# e.g., for a Go project: make check (if a Makefile exists)
+# Run all checks (tests, coverage)
+export PYTHONPATH=. && poetry run pytest --cov=app --cov-report=term-missing
 ```
 
 ## Testing Requirements
