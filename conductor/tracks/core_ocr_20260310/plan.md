@@ -22,11 +22,11 @@
     - [x] Implement `markdown_formatter.py`
 - [x] Task: Conductor - User Manual Verification 'Phase 2: PDF & Batch Processing' (Protocol in workflow.md) 5df1825
 
-## Phase 3: API Integration & Finalization
+## Phase 3: API Integration & Finalization [checkpoint: 73ca78e]
 - [x] Task: Create FastAPI endpoints for uploading PDFs/images and starting OCR jobs d9aecb0
     - [x] Write integration tests for API endpoints
     - [x] Implement `main.py` with upload and status endpoints
 - [x] Task: Finalize real-time progress tracking via API 9f03f7c
     - [x] Write tests for real-time status updates
     - [x] Implement async processing and status polling
-- [ ] Task: Conductor - User Manual Verification 'Phase 3: API Integration & Finalization' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 3: API Integration & Finalization' (Protocol in workflow.md) 73ca78e
