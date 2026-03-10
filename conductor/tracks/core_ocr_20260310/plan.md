@@ -26,7 +26,7 @@
 - [x] Task: Create FastAPI endpoints for uploading PDFs/images and starting OCR jobs d9aecb0
     - [x] Write integration tests for API endpoints
     - [x] Implement `main.py` with upload and status endpoints
-- [ ] Task: Finalize real-time progress tracking via API
-    - [ ] Write tests for real-time status updates
-    - [ ] Implement async processing and status polling
+- [x] Task: Finalize real-time progress tracking via API 9f03f7c
+    - [x] Write tests for real-time status updates
+    - [x] Implement async processing and status polling
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: API Integration & Finalization' (Protocol in workflow.md)
