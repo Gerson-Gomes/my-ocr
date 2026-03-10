@@ -1,17 +1,22 @@
 from PIL import Image
 import os
 
+
 def preprocess_image(input_path: str, output_path: str, threshold: int = 128) -> Image.Image:
-    """
-    Preprocess an image for better OCR results.
+    """Preprocess an image for better OCR results.
     - Converts to grayscale
     - Applies simple thresholding
     
-    :param input_path: Path to the input image.
-    :param output_path: Path to save the processed image.
-    :param threshold: Pixel value threshold for binarization.
-    :return: Processed PIL Image object.
-    :raises FileNotFoundError: If input file does not exist.
+    Args:
+        input_path: Path to the input image.
+        output_path: Path to save the processed image.
+        threshold: Pixel value threshold for binarization.
+        
+    Returns:
+        Processed PIL Image object.
+        
+    Raises:
+        FileNotFoundError: If input file does not exist.
     """
     if not os.path.exists(input_path):
         raise FileNotFoundError(f"Input image not found at: {input_path}")

@@ -1,12 +1,15 @@
 from typing import List
 
+
 def format_text_to_markdown(pages: List[str], include_page_numbers: bool = True) -> str:
-    """
-    Format a list of extracted text pages into a single Markdown document.
+    """Format a list of extracted text pages into a single Markdown document.
     
-    :param pages: List of text strings from each page.
-    :param include_page_numbers: Whether to add page number headers.
-    :return: Formatted Markdown string.
+    Args:
+        pages: List of text strings from each page.
+        include_page_numbers: Whether to add page number headers.
+        
+    Returns:
+        Formatted Markdown string.
     """
     if not pages:
         return ""

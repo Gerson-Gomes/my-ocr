@@ -2,13 +2,18 @@ import pytesseract
 from PIL import Image
 import os
 
+
 def extract_text(image_path: str) -> str:
-    """
-    Extract text from an image file using Tesseract OCR.
+    """Extract text from an image file using Tesseract OCR.
     
-    :param image_path: Path to the image file.
-    :return: Extracted text as a string.
-    :raises FileNotFoundError: If the image file does not exist.
+    Args:
+        image_path: Path to the image file.
+        
+    Returns:
+        Extracted text as a string.
+        
+    Raises:
+        FileNotFoundError: If the image file does not exist.
     """
     if not os.path.exists(image_path):
         raise FileNotFoundError(f"Image file not found at: {image_path}")

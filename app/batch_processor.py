@@ -4,22 +4,28 @@ from app.ocr_engine import extract_text
 from app.image_processor import preprocess_image
 from app.pdf_processor import extract_pages_as_images
 
+
 class BatchProcessor:
+    """Processor to handle batch OCR jobs for images and PDFs."""
+
     def __init__(self, progress_callback: Optional[Callable[[int, int], None]] = None):
-        """
-        Initialize the BatchProcessor.
+        """Initialize the BatchProcessor.
         
-        :param progress_callback: An optional function to call with progress updates (current, total).
+        Args:
+            progress_callback: An optional function to call with progress 
+                updates (current, total).
         """
         self.progress_callback = progress_callback
 
     def process_images(self, image_paths: List[str], temp_dir: str = "temp") -> List[str]:
-        """
-        Process a list of image files: pre-process and then extract text.
+        """Process a list of image files: pre-process and then extract text.
         
-        :param image_paths: List of paths to the image files.
-        :param temp_dir: Directory to save pre-processed images.
-        :return: List of extracted text from each image.
+        Args:
+            image_paths: List of paths to the image files.
+            temp_dir: Directory to save pre-processed images.
+            
+        Returns:
+            List of extracted text from each image.
         """
         if not os.path.exists(temp_dir):
             os.makedirs(temp_dir)
@@ -43,12 +49,14 @@ class BatchProcessor:
         return results
 
     def process_pdf(self, pdf_path: str, temp_dir: str = "temp") -> List[str]:
-        """
-        Process a PDF file: extract pages as images, pre-process, and extract text.
+        """Process a PDF file: extract pages as images, pre-process, and extract text.
         
-        :param pdf_path: Path to the PDF file.
-        :param temp_dir: Directory to save intermediate files.
-        :return: List of extracted text from each page.
+        Args:
+            pdf_path: Path to the PDF file.
+            temp_dir: Directory to save intermediate files.
+            
+        Returns:
+            List of extracted text from each page.
         """
         # 1. Extract pages as images
         pdf_temp_dir = os.path.join(temp_dir, "pdf_pages")

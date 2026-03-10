@@ -5,13 +5,27 @@ import shutil
 from app.batch_processor import BatchProcessor
 from app.markdown_formatter import format_text_to_markdown
 
+
 app = FastAPI(title="My OCR App")
 
 # In-memory job storage
 jobs = {}
 
+
 @app.post("/upload/pdf")
 async def upload_pdf(background_tasks: BackgroundTasks, file: UploadFile = File(...)):
+    """Upload a scanned PDF file and start an OCR job in the background.
+    
+    Args:
+        background_tasks: FastAPI BackgroundTasks object.
+        file: The uploaded PDF file.
+        
+    Returns:
+        A dictionary containing the job_id.
+        
+    Raises:
+        HTTPException: If the file is not a PDF.
+    """
     if not file.filename.endswith(".pdf"):
         raise HTTPException(status_code=400, detail="Only PDF files are supported.")
     
@@ -32,13 +46,32 @@ async def upload_pdf(background_tasks: BackgroundTasks, file: UploadFile = File(
     
     return {"job_id": job_id}
 
+
 @app.get("/status/{job_id}")
 async def get_status(job_id: str):
+    """Retrieve the status and results of an OCR job.
+    
+    Args:
+        job_id: The unique identifier of the OCR job.
+        
+    Returns:
+        A dictionary containing the job status, progress, and result.
+        
+    Raises:
+        HTTPException: If the job_id is not found.
+    """
     if job_id not in jobs:
         raise HTTPException(status_code=404, detail="Job not found.")
     return jobs[job_id]
 
+
 def run_ocr_job(job_id: str, pdf_path: str):
+    """Internal function to execute the OCR processing pipeline.
+    
+    Args:
+        job_id: The unique identifier of the OCR job.
+        pdf_path: Path to the uploaded PDF file.
+    """
     try:
         jobs[job_id]["status"] = "processing"
         

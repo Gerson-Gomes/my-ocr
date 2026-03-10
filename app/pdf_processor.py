@@ -2,14 +2,19 @@ import fitz  # PyMuPDF
 import os
 from typing import List
 
+
 def extract_pages_as_images(pdf_path: str, output_dir: str) -> List[str]:
-    """
-    Extract each page of a PDF as a separate image file.
+    """Extract each page of a PDF as a separate image file.
     
-    :param pdf_path: Path to the PDF file.
-    :param output_dir: Directory to save the extracted images.
-    :return: List of paths to the extracted image files.
-    :raises FileNotFoundError: If the PDF file does not exist.
+    Args:
+        pdf_path: Path to the PDF file.
+        output_dir: Directory to save the extracted images.
+        
+    Returns:
+        List of paths to the extracted image files.
+        
+    Raises:
+        FileNotFoundError: If the PDF file does not exist.
     """
     if not os.path.exists(pdf_path):
         raise FileNotFoundError(f"PDF file not found at: {pdf_path}")
