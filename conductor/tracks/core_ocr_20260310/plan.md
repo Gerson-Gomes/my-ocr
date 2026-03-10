@@ -2,9 +2,9 @@
 
 ## Phase 1: Environment Setup & OCR Integration
 - [x] Task: Set up Python development environment and install dependencies (FastAPI, pytesseract, PyMuPDF, Pillow) ea69433
-- [ ] Task: Implement basic Tesseract OCR wrapper for single image text extraction
-    - [ ] Write tests for basic text extraction
-    - [ ] Implement `ocr_engine.py` with `extract_text` function
+- [x] Task: Implement basic Tesseract OCR wrapper for single image text extraction ec85137
+    - [x] Write tests for basic text extraction
+    - [x] Implement `ocr_engine.py` with `extract_text` function
 - [ ] Task: Implement image pre-processing pipeline (grayscale, thresholding)
     - [ ] Write tests for image pre-processing
     - [ ] Implement `image_processor.py` with `preprocess_image` function
